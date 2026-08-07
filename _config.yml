@@ -1,13 +1,12 @@
 # Site settings
 title: "The Grimoire"
 author: "Saph, Traneptora"
-description:
-  "A searchable D&D 5e spell list, sorted by class and level."
-baseurl: "" # the subpath of your site, e.g. /blog/
-url: "https://grimoire.thebombzen.xyz" # the base hostname & protocol for your site
+description: "A searchable D&D 5e spell list, sorted by class and level."
+baseurl: "/grimoiresianti" # the subpath of your site, e.g. /blog/
+url: "https://konradmaciejczyk7-ops.github.io" # the base hostname & protocol for your site
 source-url: "https://github.com/Traneptora/grimoire/"
 permalink: "/:categories/:title"
-exclude: ['Gemfile', 'Gemfile.lock', 'Rakefile', 'README.md']
+exclude: ["Gemfile", "Gemfile.lock", "Rakefile", "README.md"]
 
 # Build settings
 markdown: kramdown
@@ -15,8 +14,7 @@ highlighter: pygments
 
 # Site defaults
 defaults:
-  -
-    scope:
+  - scope:
       path: ""
       type: "posts"
     values:

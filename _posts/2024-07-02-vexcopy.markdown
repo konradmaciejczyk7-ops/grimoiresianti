@@ -1,0 +1,28 @@
+---
+layout: post
+title: "Vex"
+date: 2026-08-07
+sources: [HomebrewSianti]
+tags: [warlock, bard, action, cantrip, enchantment]
+---
+
+**Enchantment cantrip**
+
+**Casting Time**: 1 action
+
+**Range**: 60 feet
+
+**Components**: V
+
+**Duration**: 1 Minute
+
+You disrupt the perception of a creature within range. Target is affected by one of the following:
+
+- The sensation of being watched.
+- A sudden chill, warmth, or shiver.
+- A brief lapse in focus.
+- A feeling of a phantom itch, crawling bug, or pebble in their shoe.
+- Hiccups, yawns, sneezes, or coughing.
+- A fleeting sense of dizziness.
+
+You can have 3 of such effects active at a time.
